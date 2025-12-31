@@ -4,7 +4,7 @@ A pixel-perfect implementation of the Feeble assessment featuring smooth animati
 
 ## 🚀 Live Demo
 
-**Live Site:** [Your Vercel Deployment URL]  
+**Live Site:** https://feeble-assessment.vercel.app  
 **Repository:** https://github.com/hackib-dev/feeble-assessment.git
 
 ## 🛠️ Tech Stack
